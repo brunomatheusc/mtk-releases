@@ -3,7 +3,7 @@
 Player de multitracks para o culto: faixas sempre em sincronia, seções, pad contínuo, repertórios,
 modo Ao vivo e controle remoto pelo celular.
 
-**Versão atual: 0.2.1**
+**Versão atual: 0.2.3**
 
 | | |
 | --- | --- |
